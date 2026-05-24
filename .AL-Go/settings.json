@@ -1,9 +1,9 @@
 {
   "country": "us",
   "appSourceCopMandatoryAffixes": [
-    "<affix>"
+    "Dummy"
   ],
-  "appFolders": [],
+  "appFolders": ["App"],
   "testFolders": [],
   "bcptTestFolders": []
 }
