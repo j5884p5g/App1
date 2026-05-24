@@ -3,7 +3,7 @@
   "appSourceCopMandatoryAffixes": [
     "<affix>"
   ],
-  "appFolders": [],
+  "appFolders": ["App"],
   "testFolders": [],
   "bcptTestFolders": []
 }
